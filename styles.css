@@ -29,6 +29,5 @@
   .promise-inner{grid-template-columns:1fr;gap:12px;padding:48px 0}
   .promise h2,.promise h2 strong{font-size:54px;line-height:.9}
 }
-@media(max-width:360px){.promise h2,.promise h2 strong{font-size:48px}}
-@media(max-width:620px){.promise h2{max-width:330px;text-wrap:balance}}
-@media(max-width:440px){.promise h2{max-width:290px}}
+@media(max-width:400px){.promise h2,.promise h2 strong{font-size:48px}}
+@media(max-width:350px){.promise h2,.promise h2 strong{font-size:42px}}
