@@ -18,6 +18,6 @@ form.addEventListener('submit', event => {
   const data = new FormData(form);
   const labels = ['name','phone','email','year','vehicle','service','details','zip','parts'];
   const body = labels.map(key => `${key.toUpperCase()}: ${data.get(key) || 'Not provided'}`).join('\n');
-  document.getElementById('form-status').textContent = 'Opening your email app with the request addressed to Browns.';
+  document.getElementById('form-status').textContent = 'Opening your email app. Press send there to finish your request. If nothing opens, call 943-240-8024 or email brownsautoservice@outlook.com.';
   location.href = `mailto:brownsautoservice@outlook.com?subject=${encodeURIComponent('Free Estimate Request - Browns Mobile Auto Service')}&body=${encodeURIComponent(body)}`;
 });
